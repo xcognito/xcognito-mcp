@@ -3,9 +3,9 @@
   "name": "ai.xcognito/energy-evidence",
   "title": "xcognito Energy Evidence Radar",
   "description": "Read-only energy technology adoption & benchmark intelligence (2009-2026) with primary citations.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
-    "url": "https://github.com/ChristisKing1992/xcognito-mcp",
+    "url": "https://github.com/xcognito/xcognito-mcp",
     "source": "github"
   },
   "websiteUrl": "https://xcognito.ai/mcp/",
