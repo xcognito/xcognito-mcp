@@ -1,0 +1,24 @@
+{
+  "id": "xcognito-energy-evidence",
+  "name": "xcognito Energy Evidence Radar",
+  "category": "energy-intelligence",
+  "description": "Public read-only MCP server for upstream, subsea, midstream, and downstream energy technology adoption (2009-2026), TRL maturity, outcome benchmarks, and provider penetration grounded in primary https:// citations.",
+  "homepage": "https://xcognito.ai/mcp/",
+  "transport": "streamable-http",
+  "endpoint": "https://mcp.xcognito.ai/mcp",
+  "discovery": "https://mcp.xcognito.ai/.well-known/mcp/server-card.json",
+  "registry_manifest": "https://mcp.xcognito.ai/server.json",
+  "auth": "none",
+  "pricing": "free",
+  "read_only": true,
+  "tools": [
+    "search",
+    "fetch",
+    "list_energy_technologies",
+    "get_technology_hype_profile",
+    "compare_operators_on_tech",
+    "build_readiness_scorecard",
+    "get_impact_synthesis_brief",
+    "list_technology_providers"
+  ]
+}

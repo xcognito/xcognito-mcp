@@ -1,0 +1,12 @@
+{
+  "model": "gpt-5",
+  "tools": [
+    {
+      "type": "mcp",
+      "server_label": "xcognito",
+      "server_url": "https://mcp.xcognito.ai/mcp",
+      "require_approval": "never"
+    }
+  ],
+  "input": "Compare ADNOC, Saudi Aramco, Equinor, and Shell on CCUS post-combustion storage using xcognito and include primary source URLs."
+}

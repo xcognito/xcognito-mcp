@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "xcognito": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.xcognito.ai/mcp"
+      ]
+    }
+  }
+}
